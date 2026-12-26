@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-hero-dark.svg">
-  <img alt="Chayan Das: Aspiring Machine Learning Engineer. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 168 contributions on 13 active days." src="./assets/breakdown-hero-light.svg" width="100%">
+  <img alt="Chayan Das: Aspiring Machine Learning Engineer. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 170 contributions on 13 active days." src="./assets/breakdown-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -15,7 +15,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-script-dark.svg">
-  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with khetsetu, wealthmore-personal-finance-manager, cloudcheck-weather-app, taskflow-todo-app merged over it, then graded, written out as v013 and viewed. Render log: 168 contributions on 13 active days, longest streak 4 days, longest break 235 days, peak day December 26 with 43, 2 followers, 0 stars, on GitHub since 2026. Languages: JavaScript 43%, Python 27%, CSS 18%, HTML 12%." src="./assets/breakdown-script-light.svg" width="100%">
+  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with khetsetu, cloudcheck-weather-app, taskflow-todo-app, wealthmore-personal-finance-manager merged over it, then graded, written out as v013 and viewed. Render log: 170 contributions on 13 active days, longest streak 4 days, longest break 235 days, peak day December 26 with 45, 2 followers, 0 stars, on GitHub since 2026. Languages: JavaScript 43%, Python 27%, CSS 18%, HTML 12%." src="./assets/breakdown-script-light.svg" width="100%">
 </picture>
 </p>
 
@@ -35,13 +35,13 @@
 
 #### Credits
 
-- **[khetsetu](https://github.com/anuragshroff/khetsetu)**  
+- **[khetsetu](https://github.com/Chayan1906/khetsetu)** · KhetSetu — A smart AgriTech platform connecting farmers, buyers, and markets with harvest forecasting, price comparison, supply-demand matching, and logistics management.  
   <sub>TypeScript</sub>
-- **[wealthmore-personal-finance-manager](https://github.com/Chayan1906/wealthmore-personal-finance-manager)** · WealthMore — All-in-one personal finance manager with SIP & EMI calculators, savings goals, expense tracker, budget planner, and financial insights.  
-  <sub>JavaScript</sub>
 - **[cloudcheck-weather-app](https://github.com/Chayan1906/cloudcheck-weather-app)** · CloudCheck — An editorial weather web app built with HTML, CSS, vanilla JS, and Open-Meteo. A little closer to the sky.  
   <sub>JavaScript</sub>
 - **[taskflow-todo-app](https://github.com/Chayan1906/taskflow-todo-app)** · TaskFlow — A modern, responsive To-Do List web app built with HTML5, CSS3, Vanilla JavaScript, and LocalStorage.  
+  <sub>JavaScript</sub>
+- **[wealthmore-personal-finance-manager](https://github.com/Chayan1906/wealthmore-personal-finance-manager)** · WealthMore — All-in-one personal finance manager with SIP & EMI calculators, savings goals, expense tracker, budget planner, and financial insights.  
   <sub>JavaScript</sub>
 
 **Toolkit:** JavaScript · Python · CSS · HTML
@@ -49,6 +49,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-end-dark.svg">
-  <img alt="End card: an on-set lighting reference kit, with a grey ball, a chrome ball and a colour chart. Thanks for watching." src="./assets/breakdown-end-light.svg" width="100%">
+  <img alt="End card: an on-set lighting reference kit, with a grey ball, a chrome ball and a colour chart. STAY CURIOUS, KEEP BUILDING." src="./assets/breakdown-end-light.svg" width="100%">
 </picture>
 </p>
