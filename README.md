@@ -1,19 +1,21 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Chayan Das: Aspiring Machine Learning Engineer. Cinematic title card: a black hole whose accretion disk is drawn from 142 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Chayan Das: Aspiring Machine Learning Engineer. Cinematic title card: a black hole whose accretion disk is drawn from 155 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Chayan Das</b> · Aspiring Machine Learning Engineer</p>
 <p align="center"><a href="https://www.linkedin.com/in/chayandas19"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
+> **Current objective.** Exploring Machine Learning, Deep Learning, Generative AI, and LLMs. Strengthening my knowledge of Python, Mathematics, and AI/ML concepts.
+
 #### Telemetry
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for CODE CREATE INNOVATE: 1 years on GitHub, 142 contributions in the last 12 months, 13 active days, longest streak 4 days, 0 stars, 2 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for CODE CREATE INNOVATE: 1 years on GitHub, 155 contributions in the last 12 months, 13 active days, longest streak 4 days, 0 stars, 2 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -31,9 +33,9 @@
 
 #### Flight log
 
-- `MSN-01` **[Chayan1906](https://github.com/Chayan1906/Chayan1906)**  
-- `MSN-02` **[khetsetu](https://github.com/anuragshroff/khetsetu)**  
+- `MSN-01` **[khetsetu](https://github.com/anuragshroff/khetsetu)**  
   <sub>TypeScript</sub>
+- `MSN-02` **[Chayan1906](https://github.com/Chayan1906/Chayan1906)**  
 
 <p align="center">
 <picture>
