@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Chayan Das: Aspiring Machine Learning Engineer. Cinematic title card: a black hole whose accretion disk is drawn from 140 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Chayan Das: Aspiring Machine Learning Engineer. Cinematic title card: a black hole whose accretion disk is drawn from 141 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 140 contributions in the last 12 months, 13 active days, longest streak 4 days, 0 stars, 2 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for CODE CREATE INNOVATE: 1 years on GitHub, 141 contributions in the last 12 months, 13 active days, longest streak 4 days, 0 stars, 2 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -38,6 +38,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+  <img alt="End of transmission. STAY CURIOUS, KEEP BUILDING.." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
 </p>
