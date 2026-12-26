@@ -34,4 +34,11 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
   <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
-</p>
+</p><img width="1200" height="440" alt="singularity-telemetry-light" src="https://github.com/user-attachments/assets/b69d9b39-35b2-4a5f-a40f-4400d712ff5a" />
+<img width="1200" height="440" alt="singularity-telemetry-dark" src="https://github.com/user-attachments/assets/a46a01f2-f2ac-4c5c-8e63-87baa8d7400d" />
+<img width="1200" height="560" alt="singularity-hero-light" src="https://github.com/user-attachments/assets/0013cc62-f6ca-45a9-bb20-35a785342ef6" />
+<img width="1200" height="560" alt="singularity-hero-dark" src="https://github.com/user-attachments/assets/81aa99f4-bfec-47d4-8af9-239524b668ce" />
+<img width="1200" height="170" alt="singularity-end-light" src="https://github.com/user-attachments/assets/1531a4c1-95a2-48ee-a65f-a8c9e9e463b4" />
+<img width="1200" height="170" alt="singularity-end-dark" src="https://github.com/user-attachments/assets/f090a791-0bd7-4ce8-8abe-b2cfc858d8d2" />
+<img width="93" height="28" alt="linkedin" src="https://github.com/user-attachments/assets/5ed217d0-0b3f-499f-844b-58c4b5640f23" />
+
