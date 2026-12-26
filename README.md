@@ -35,6 +35,3 @@
   <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
 </p>
-## 📊 My GitHub Statistics
-
-![GitHub Metrics](./github-metrics.svg)
